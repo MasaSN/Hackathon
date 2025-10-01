@@ -1,0 +1,31 @@
+{
+  "trips": [
+    {
+      "id": 1,
+      "title": "Istanbul 1-Day Tour",
+      "user_id": 101,
+      "locations": ["Istanbul"],
+      "places": ["Hagia Sophia"],
+      "restaurants": ["Sultanahmet Köftecisi"],
+      "tags": ["historical", "cultural", "food"]
+    },
+    {
+      "id": 2,
+      "title": "Cappadocia Adventure",
+      "user_id": 102,
+      "locations": ["Cappadocia"],
+      "places": ["Göreme Open Air Museum"],
+      "restaurants": ["Cafe Cappadocia"],
+      "tags": ["adventure", "scenic", "relax"]
+    },
+    {
+      "id": 3,
+      "title": "Antalya Beach Trip",
+      "user_id": 103,
+      "locations": ["Antalya"],
+      "places": ["Konyaaltı Beach"],
+      "restaurants": ["Seafood Paradise"],
+      "tags": ["beach", "family", "relax"]
+    }
+  ]
+}

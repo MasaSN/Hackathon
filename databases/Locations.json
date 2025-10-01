@@ -1,0 +1,28 @@
+{
+  "locations": [
+    {
+      "id": 1,
+      "name": "Istanbul",
+      "description": "The largest city in Turkey, known for its history and Bosphorus views.",
+      "tags": ["historical", "city", "cultural"]
+    },
+    {
+      "id": 2,
+      "name": "Cappadocia",
+      "description": "Famous for its unique rock formations and hot air balloon rides.",
+      "tags": ["nature", "adventure", "scenic"]
+    },
+    {
+      "id": 3,
+      "name": "Antalya",
+      "description": "A popular coastal city with beaches and resorts.",
+      "tags": ["beach", "resort", "relax"]
+    },
+    {
+      "id": 4,
+      "name": "Izmir",
+      "description": "A vibrant coastal city with markets and cultural sites.",
+      "tags": ["city", "cultural", "coastal"]
+    }
+  ]
+}

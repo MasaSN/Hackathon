@@ -1,0 +1,58 @@
+{
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "Sultanahmet Köftecisi",
+      "city": "Istanbul",
+      "cuisine": "Turkish",
+      "description": "A famous local spot serving traditional Turkish köfte (meatballs) with pilaf and ayran in a casual setting.",
+      "price_range": "$$",
+      "tags": ["local", "traditional", "family", "casual"]
+    },
+    {
+      "id": 2,
+      "name": "Nusr-Et Steakhouse",
+      "city": "Istanbul",
+      "cuisine": "Steakhouse",
+      "description": "Upscale dining experience offering premium steaks, modern atmosphere, and Instagram-famous presentation.",
+      "price_range": "$$$$",
+      "tags": ["luxury", "international", "steak", "fine dining"]
+    },
+    {
+      "id": 3,
+      "name": "Falafel House",
+      "city": "Istanbul",
+      "cuisine": "Middle Eastern",
+      "description": "Affordable and cozy restaurant specializing in vegetarian-friendly falafel wraps, hummus, and shawarma.",
+      "price_range": "$",
+      "tags": ["vegetarian", "budget", "casual", "streetfood"]
+    },
+    {
+      "id": 4,
+      "name": "Cafe Cappadocia",
+      "city": "Cappadocia",
+      "cuisine": "Cafe",
+      "description": "A scenic café offering fresh coffee, pastries, and light meals with panoramic views of Cappadocia’s fairy chimneys.",
+      "price_range": "$$",
+      "tags": ["coffee", "scenic", "relax"]
+    },
+    {
+      "id": 5,
+      "name": "Seafood Paradise",
+      "city": "Antalya",
+      "cuisine": "Seafood",
+      "description": "Elegant seaside restaurant specializing in freshly caught fish, shellfish, and Mediterranean-inspired seafood platters.",
+      "price_range": "$$$",
+      "tags": ["seafood", "beach", "fine-dining"]
+    },
+    {
+      "id": 6,
+      "name": "Kordon Balıkçısı",
+      "city": "Izmir",
+      "cuisine": "Seafood",
+      "description": "Traditional coastal seafood eatery located on the famous Kordon, serving meze, grilled fish, and raki in a lively atmosphere.",
+      "price_range": "$$",
+      "tags": ["seafood", "traditional", "coastal"]
+    }
+  ]
+}

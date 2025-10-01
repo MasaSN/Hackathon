@@ -1,0 +1,78 @@
+{
+  "departures": [
+    {
+      "number": "AF 3139",
+      "status": "Departed",
+      "codeshareStatus": "IsCodeshared",
+      "airline": {
+        "name": "Air France"
+      },
+      "aircraft": {
+        "model": "Embraer EMB 190",
+        "reg": "PH-EXV"
+      },
+      "departure": {
+        "city": "Paris",
+        "airport": {
+          "iata": "CDG",
+          "icao": "LFPG",
+          "name": "Charles de Gaulle Airport"
+        },
+        "scheduledTimeLocal": "2025-09-29 14:00+02:00",
+        "actualTimeLocal": "2025-09-29 14:10+02:00",
+        "terminal": "2",
+        "gate": "B20",
+        "checkInDesk": "6-8",
+        "quality": ["Basic", "Live"]
+      },
+      "arrival": {
+        "city": "London",
+        "airport": {
+          "iata": "LHR",
+          "icao": "EGLL",
+          "name": "Heathrow Airport"
+        },
+        "scheduledTimeLocal": "2025-09-29 15:00+01:00",
+        "actualTimeLocal": "2025-09-29 15:05+01:00",
+        "quality": []
+      }
+    },
+    {
+      "number": "LH 204",
+      "status": "Scheduled",
+      "codeshareStatus": "IsCodeshared",
+      "airline": {
+        "name": "Lufthansa"
+      },
+      "aircraft": {
+        "model": "Boeing 737-800",
+        "reg": "D-ABCD"
+      },
+      "departure": {
+        "city": "Frankfurt",
+        "airport": {
+          "iata": "FRA",
+          "icao": "EDDF",
+          "name": "Frankfurt Airport"
+        },
+        "scheduledTimeLocal": "2025-09-29 09:00+02:00",
+        "actualTimeLocal": "2025-09-29 09:05+02:00",
+        "terminal": "1",
+        "gate": "A12",
+        "checkInDesk": "1-3",
+        "quality": ["Basic"]
+      },
+      "arrival": {
+        "city": "New York",
+        "airport": {
+          "iata": "JFK",
+          "icao": "KJFK",
+          "name": "John F. Kennedy International Airport"
+        },
+        "scheduledTimeLocal": "2025-09-29 12:30-04:00",
+        "actualTimeLocal": "2025-09-29 12:35-04:00",
+        "quality": []
+      }
+    }
+  ]
+}

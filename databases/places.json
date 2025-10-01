@@ -1,0 +1,60 @@
+{
+  "places": [
+    {
+      "id": 1,
+      "name": "Hagia Sophia",
+      "city": "Istanbul",
+      "type": "Historical",
+      "tags": ["historical", "museum", "cultural"]
+    },
+    {
+      "id": 2,
+      "name": "Topkapi Palace",
+      "city": "Istanbul",
+      "type": "Historical",
+      "tags": ["palace", "museum", "cultural"]
+    },
+    {
+      "id": 3,
+      "name": "Grand Bazaar",
+      "city": "Istanbul",
+      "type": "Market",
+      "tags": ["shopping", "cultural", "traditional"]
+    },
+    {
+      "id": 4,
+      "name": "Bosphorus Cruise",
+      "city": "Istanbul",
+      "type": "Tour",
+      "tags": ["scenic", "water", "relax"]
+    },
+    {
+      "id": 5,
+      "name": "Galata Tower",
+      "city": "Istanbul",
+      "type": "Historical",
+      "tags": ["historical", "viewpoint", "photography"]
+    },
+    {
+      "id": 6,
+      "name": "Istiklal Street",
+      "city": "Istanbul",
+      "type": "Street",
+      "tags": ["shopping", "food", "nightlife"]
+    },
+    {
+      "id": 7,
+      "name": "Süleymaniye Mosque",
+      "city": "Istanbul",
+      "type": "Religious",
+      "tags": ["historical", "architecture", "cultural"]
+    },
+    {
+      "id": 8,
+      "name": "Ortaköy",
+      "city": "Istanbul",
+      "type": "Neighborhood",
+      "tags": ["scenic", "food", "photography"]
+    }
+  ]
+}
