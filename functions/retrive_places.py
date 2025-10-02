@@ -41,6 +41,9 @@ def find_relevent_areas(location: str, place_tag: str = None, restaurant_tag: st
         "places": selected_places,
         "restaurants": selected_restaurants
     }
+    print("--------------------------")
+    print(candidates)
+    print("-----------------------")
     return candidates
 
 

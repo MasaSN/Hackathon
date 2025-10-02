@@ -4,6 +4,7 @@
       "id": 1,
       "name": "Hagia Sophia",
       "city": "Istanbul",
+      "location": "Sultanahmet",
       "type": "Historical",
       "tags": ["historical", "museum", "cultural"]
     },
@@ -11,6 +12,7 @@
       "id": 2,
       "name": "Topkapi Palace",
       "city": "Istanbul",
+      "location": "Sultanahmet",
       "type": "Historical",
       "tags": ["palace", "museum", "cultural"]
     },
@@ -18,6 +20,7 @@
       "id": 3,
       "name": "Grand Bazaar",
       "city": "Istanbul",
+      "location": "Beyazıt",
       "type": "Market",
       "tags": ["shopping", "cultural", "traditional"]
     },
@@ -25,6 +28,7 @@
       "id": 4,
       "name": "Bosphorus Cruise",
       "city": "Istanbul",
+      "location": "Eminönü",
       "type": "Tour",
       "tags": ["scenic", "water", "relax"]
     },
@@ -32,6 +36,7 @@
       "id": 5,
       "name": "Galata Tower",
       "city": "Istanbul",
+      "location": "Karaköy",
       "type": "Historical",
       "tags": ["historical", "viewpoint", "photography"]
     },
@@ -39,6 +44,7 @@
       "id": 6,
       "name": "Istiklal Street",
       "city": "Istanbul",
+      "location": "Taksim",
       "type": "Street",
       "tags": ["shopping", "food", "nightlife"]
     },
@@ -46,6 +52,7 @@
       "id": 7,
       "name": "Süleymaniye Mosque",
       "city": "Istanbul",
+      "location": "Eminönü",
       "type": "Religious",
       "tags": ["historical", "architecture", "cultural"]
     },
@@ -53,8 +60,65 @@
       "id": 8,
       "name": "Ortaköy",
       "city": "Istanbul",
+      "location": "Ortaköy",
       "type": "Neighborhood",
       "tags": ["scenic", "food", "photography"]
+    },
+    {
+      "id": 9,
+      "name": "Etiler District",
+      "city": "Istanbul",
+      "location": "Etiler",
+      "type": "Neighborhood",
+      "tags": ["luxury", "dining", "nightlife"]
+    },
+    {
+      "id": 10,
+      "name": "Çengelköy",
+      "city": "Istanbul",
+      "location": "Çengelköy",
+      "type": "Neighborhood",
+      "tags": ["traditional", "breakfast", "scenic"]
+    },
+    {
+      "id": 11,
+      "name": "Üsküdar Coast",
+      "city": "Istanbul",
+      "location": "Üsküdar",
+      "type": "Neighborhood",
+      "tags": ["coastal", "traditional", "historic"]
+    },
+    {
+      "id": 12,
+      "name": "Edinekapı",
+      "city": "Istanbul",
+      "location": "Edinekapı",
+      "type": "Neighborhood",
+      "tags": ["historic", "traditional", "cultural"]
+    },
+    {
+      "id": 13,
+      "name": "Alsancak Kordon",
+      "city": "Izmir",
+      "location": "Alsancak Kordon",
+      "type": "Seaside Promenade",
+      "tags": ["scenic", "seafood", "nightlife"]
+    },
+    {
+      "id": 14,
+      "name": "Konyaaltı Beach",
+      "city": "Antalya",
+      "location": "Konyaaltı Beach",
+      "type": "Beach",
+      "tags": ["scenic", "relax", "seafood"]
+    },
+    {
+      "id": 15,
+      "name": "Göreme Fairy Chimneys",
+      "city": "Cappadocia",
+      "location": "Göreme",
+      "type": "Natural",
+      "tags": ["scenic", "nature", "photography"]
     }
   ]
 }

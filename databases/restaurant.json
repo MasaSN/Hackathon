@@ -4,6 +4,7 @@
       "id": 1,
       "name": "Sultanahmet Köftecisi",
       "city": "Istanbul",
+      "location": "Sultanahmet",
       "cuisine": "Turkish",
       "description": "A famous local spot serving traditional Turkish köfte (meatballs) with pilaf and ayran in a casual setting.",
       "price_range": "$$",
@@ -13,6 +14,7 @@
       "id": 2,
       "name": "Nusr-Et Steakhouse",
       "city": "Istanbul",
+      "location": "Etiler",
       "cuisine": "Steakhouse",
       "description": "Upscale dining experience offering premium steaks, modern atmosphere, and Instagram-famous presentation.",
       "price_range": "$$$$",
@@ -22,6 +24,7 @@
       "id": 3,
       "name": "Falafel House",
       "city": "Istanbul",
+      "location": "Taksim",
       "cuisine": "Middle Eastern",
       "description": "Affordable and cozy restaurant specializing in vegetarian-friendly falafel wraps, hummus, and shawarma.",
       "price_range": "$",
@@ -31,6 +34,7 @@
       "id": 4,
       "name": "Cafe Cappadocia",
       "city": "Cappadocia",
+      "location": "Göreme",
       "cuisine": "Cafe",
       "description": "A scenic café offering fresh coffee, pastries, and light meals with panoramic views of Cappadocia’s fairy chimneys.",
       "price_range": "$$",
@@ -40,6 +44,7 @@
       "id": 5,
       "name": "Seafood Paradise",
       "city": "Antalya",
+      "location": "Konyaaltı Beach",
       "cuisine": "Seafood",
       "description": "Elegant seaside restaurant specializing in freshly caught fish, shellfish, and Mediterranean-inspired seafood platters.",
       "price_range": "$$$",
@@ -49,10 +54,51 @@
       "id": 6,
       "name": "Kordon Balıkçısı",
       "city": "Izmir",
+      "location": "Alsancak Kordon",
       "cuisine": "Seafood",
       "description": "Traditional coastal seafood eatery located on the famous Kordon, serving meze, grilled fish, and raki in a lively atmosphere.",
       "price_range": "$$",
       "tags": ["seafood", "traditional", "coastal"]
+    },
+    {
+      "id": 7,
+      "name": "Köfteci Ali Baba",
+      "city": "Istanbul",
+      "location": "Eminönü",
+      "cuisine": "Turkish",
+      "description": "A famous local spot serving traditional Turkish köfte (meatballs) with pilaf and ayran in a casual setting.",
+      "price_range": "$$",
+      "tags": ["local", "traditional", "family", "casual"]
+    },
+    {
+      "id": 8,
+      "name": "Asitane Restaurant",
+      "city": "Istanbul",
+      "location": "Edinekapı",
+      "cuisine": "Ottoman",
+      "description": "Historic restaurant serving authentic Ottoman palace recipes with a fine-dining twist.",
+      "price_range": "$$$$",
+      "tags": ["traditional", "fine-dining", "historic"]
+    },
+    {
+      "id": 9,
+      "name": "Tarihi Çınaraltı Kahvaltı",
+      "city": "Istanbul",
+      "location": "Çengelköy",
+      "cuisine": "Turkish Breakfast",
+      "description": "Traditional Turkish breakfast spot by the Bosphorus, known for simit, cheeses, and menemen.",
+      "price_range": "$",
+      "tags": ["traditional", "budget", "breakfast", "scenic"]
+    },
+    {
+      "id": 10,
+      "name": "Tarihi Kervansaray Köftecisi",
+      "city": "Istanbul",
+      "location": "Üsküdar",
+      "cuisine": "Turkish Breakfast",
+      "description": "A cozy riverside eatery offering traditional köfte alongside classic Turkish breakfast items such as simit, menemen, and fresh cheeses.",
+      "price_range": "$",
+      "tags": ["traditional", "budget", "breakfast", "scenic"]
     }
   ]
 }
