@@ -58,15 +58,32 @@ schema_format_trip_plan = types.FunctionDeclaration(
     name="format_trip_plan",
     description=(
         "Takes the raw trip data from find_relevent_areas and formats it into a structured, day-by-day itinerary. "
-        "Each day includes time slots for activities and meals, with estimated cost per person. "
-        "The output is a JSON object with 'trip_summary', 'itinerary', and optional 'note'."
     ),
     parameters=types.Schema(
         type=types.Type.OBJECT,
         properties={
             "trip_data": types.Schema(
                 type=types.Type.OBJECT,
-                description="The output of find_relevent_areas, including places, restaurants, and user note."
+                description="The output of find_relevent_areas, must include trip_context, places, and restaurants.",
+                properties={
+                    "trip_context": types.Schema(
+                        type=types.Type.OBJECT,
+                        properties={
+                            "location": types.Schema(type=types.Type.STRING),
+                            "note": types.Schema(type=types.Type.STRING)
+                        },
+                        required=["location"]
+                    ),
+                    "places": types.Schema(
+                        type=types.Type.ARRAY,
+                        items=types.Schema(type=types.Type.OBJECT)
+                    ),
+                    "restaurants": types.Schema(
+                        type=types.Type.ARRAY,
+                        items=types.Schema(type=types.Type.OBJECT)
+                    )
+                },
+                required=["trip_context", "places", "restaurants"]
             ),
             "days": types.Schema(
                 type=types.Type.INTEGER,
@@ -76,3 +93,4 @@ schema_format_trip_plan = types.FunctionDeclaration(
         required=["trip_data", "days"]
     ),
 )
+
