@@ -1,5 +1,6 @@
 
 from google.genai import types
+from functions.retrive_places import find_relevent_areas
 import json
 import os
 
@@ -54,25 +55,90 @@ def format_trip_plan(trip_data, days=2):
         "itinerary": itinerary,
         "note": trip_context.get("note")
     }
-schema_format_trip_plan = types.FunctionDeclaration(
-    name="format_trip_plan",
+
+def plan_trip(location: str, days: int = 2, place_tag: str = None, restaurant_tag: str = None, user_note: str = None):
+    print("plan trip called with :",location,days,place_tag,restaurant_tag,user_note)
+    """
+    Wrapper tool that first calls find_relevent_areas, then feeds the result into format_trip_plan.
+    This ensures structured JSON output every time.
+    """
+    trip_data = find_relevent_areas(location, place_tag, restaurant_tag, user_note)
+    return format_trip_plan(trip_data, days)
+
+
+# Schema for the wrapper tool
+schema_plan_trip = types.FunctionDeclaration(
+    name="plan_trip",
     description=(
-        "Takes the raw trip data from find_relevent_areas and formats it into a structured, day-by-day itinerary. "
-        "Each day includes time slots for activities and meals, with estimated cost per person. "
-        "The output is a JSON object with 'trip_summary', 'itinerary', and optional 'note'."
+        "Generates a complete structured itinerary for a trip. "
+        "First finds relevant areas (places & restaurants) in the given city, "
+        "then formats them into a day-by-day trip plan."
     ),
     parameters=types.Schema(
         type=types.Type.OBJECT,
         properties={
-            "trip_data": types.Schema(
-                type=types.Type.OBJECT,
-                description="The output of find_relevent_areas, including places, restaurants, and user note."
+            "location": types.Schema(
+                type=types.Type.STRING,
+                description="City name to search for relevant areas, e.g., 'Istanbul'."
             ),
             "days": types.Schema(
                 type=types.Type.INTEGER,
                 description="Number of days to distribute the activities and meals across."
-            )
+            ),
+            "place_tag": types.Schema(
+                type=types.Type.STRING,
+                description="Optional filter for places, e.g., 'historical', 'museum'."
+            ),
+            "restaurant_tag": types.Schema(
+                type=types.Type.STRING,
+                description="Optional filter for restaurants, e.g., 'luxury', 'budget', 'seafood'."
+            ),
+            "user_note": types.Schema(
+                type=types.Type.STRING,
+                description="Optional note from the user to attach to the results."
+            ),
         },
-        required=["trip_data", "days"]
+        required=["location", "days"]
     ),
 )
+
+
+# schema_format_trip_plan = types.FunctionDeclaration(
+#     name="format_trip_plan",
+#     description=(
+#         "Takes the raw trip data from find_relevent_areas and formats it into a structured, day-by-day itinerary. "
+#     ),
+#     parameters=types.Schema(
+#         type=types.Type.OBJECT,
+#         properties={
+#             "trip_data": types.Schema(
+#                 type=types.Type.OBJECT,
+#                 description="The output of find_relevent_areas, must include trip_context, places, and restaurants.",
+#                 properties={
+#                     "trip_context": types.Schema(
+#                         type=types.Type.OBJECT,
+#                         properties={
+#                             "location": types.Schema(type=types.Type.STRING),
+#                             "note": types.Schema(type=types.Type.STRING)
+#                         },
+#                         required=["location"]
+#                     ),
+#                     "places": types.Schema(
+#                         type=types.Type.ARRAY,
+#                         items=types.Schema(type=types.Type.OBJECT)
+#                     ),
+#                     "restaurants": types.Schema(
+#                         type=types.Type.ARRAY,
+#                         items=types.Schema(type=types.Type.OBJECT)
+#                     )
+#                 },
+#                 required=["trip_context", "places", "restaurants"]
+#             ),
+#             "days": types.Schema(
+#                 type=types.Type.INTEGER,
+#                 description="Number of days to distribute the activities and meals across."
+#             )
+#         },
+#         required=["trip_data", "days"]
+#     ),
+# )

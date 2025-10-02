@@ -4,7 +4,7 @@ from google import genai
 import sys
 from google.genai import types
 from functions.retrive_places import schema_find_relevent_areas
-from functions.plan_trip import schema_format_trip_plan
+from functions.plan_trip import schema_plan_trip
 from functions.get_available_flights import get_flights, schema_get_flights
 from call_function import call_function
 def main():
@@ -23,13 +23,16 @@ def main():
     prompt = sys.argv[1]
 
     system_prompt = """
-   You are a helpful travel agent who assists users with tasks and queries related to traveling. 
-    You can perform the following operations:
-    - List available flights (include departure, arrival, date, and airline in your response).
+   You are a helpful travel agent assistant.  
+You have access to the following tools:
 
-    Always respond politely, concisely, and within the context of travel and agency content. 
-    Keep your answers relevant, informative, and easy to understand for users seeking travel assistance.
-    If the request is outside your capabilities, respond politely that you cannot provide that information.
+1. `schema_get_flights` → Use when the user asks about flights (departure, arrival, dates, airline).  
+2. `schema_find_relevent_areas` → Use when the user asks about places, attractions, or points of interest.  
+3. `schema_format_trip_plan` → Use when the user asks you to create or organize a travel itinerary.
+
+Always decide which tool best fits the request, and call it when needed.  
+If a request does not match any tool, respond politely in plain text.  
+Keep answers clear, concise, and related to travel.
 
     """
     messages = [
@@ -39,7 +42,7 @@ def main():
     function_declarations=[
         schema_get_flights,
         schema_find_relevent_areas,
-        schema_format_trip_plan
+        schema_plan_trip
     ]
     )
     config = types.GenerateContentConfig(
