@@ -3,7 +3,7 @@ from google.genai import types
 import json
 import os
 
-def format_trip_plan(trip_data, days=2):
+def format_trip_plan(trip_data, days):
     print("🔹 format_trip_plan called with:", trip_data, days)
     if "result" in trip_data:
         trip_data = trip_data["result"]
